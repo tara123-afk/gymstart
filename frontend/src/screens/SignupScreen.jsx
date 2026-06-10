@@ -45,6 +45,8 @@ export default function SignupScreen({ onNext }) {
     color: 'var(--black)',
     background: 'var(--off-white)',
     outline: 'none',
+    WebkitBoxShadow: '0 0 0 1000px #F5F4F0 inset',
+    WebkitTextFillColor: '#111111',
   });
 
   return (
