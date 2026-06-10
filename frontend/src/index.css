@@ -1,0 +1,46 @@
+:root {
+  --black: #111111;
+  --white: #FFFFFF;
+  --off-white: #F5F4F0;
+  --accent: #C8F135;
+  --mid: #E8E6E0;
+  --text-muted: #777;
+  --radius: 16px;
+  --card-radius: 20px;
+  --btn-radius: 50px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--off-white);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%       { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes popIn {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}
+
+.screen-enter { animation: slideIn 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
